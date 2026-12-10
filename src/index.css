@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'Trebuchet MS', 'Segoe UI', sans-serif; color: #f3f4f3; background: #101114; font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: #101114; }
+button, input, select { font: inherit; }
+button { color: inherit; }
+::selection { background: rgba(215, 255, 87, .35); }
+.mono { font-family: 'Cascadia Mono', 'Consolas', monospace; }
+.app-shell { background: radial-gradient(ellipse at 82% -10%, color-mix(in srgb, var(--accent) 15%, transparent), transparent 42%), linear-gradient(130deg, #121316, #101114 48%, #151619); background-size: 180% 180%; animation: drift 22s ease-in-out infinite; }
+.glass { background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.075); backdrop-filter: blur(18px); }
+.thin-scrollbar { scrollbar-width: thin; scrollbar-color: #3a3b3e transparent; }
+.thin-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+.thin-scrollbar::-webkit-scrollbar-thumb { background: #3a3b3e; border-radius: 6px; }
+.range-control { accent-color: #d7ff57; }
+.drop-active { border-color: #d7ff57 !important; background: rgba(215,255,87,.07) !important; }
+.insert-line { height: 2px; background: #d7ff57; box-shadow: 0 0 10px rgba(215,255,87,.7); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
