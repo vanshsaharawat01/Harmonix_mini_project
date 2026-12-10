@@ -2,7 +2,7 @@
 
 Harmonix is a local-first music library and playlist studio. The React app keeps its catalog search, playlist editing, playback controls, and recommendation scoring in the browser. Playlist data is saved in LocalStorage; sample audio streams from SoundHelix..
 
-## Features..
+## Features
 
 - Browse 40 metadata-rich tracks, search instantly across title, artist, album, and genre, filter by genre, and sort by title, tempo, or duration.
 - Import audio files from your device; imported audio is saved in browser IndexedDB and remains local to this browser profile.
@@ -42,7 +42,7 @@ src/
   utils/            Pure recommendation scoring and in-memory search index
   App.jsx           Responsive application shell
   index.css         Tailwind directives and global visual tokens
-  main.jsx          React entry point
+  main.jsx          React entry point start
 ```
 
 ## Audio note
