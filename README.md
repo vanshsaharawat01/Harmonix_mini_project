@@ -1,6 +1,6 @@
 # Harmonix
 
-Harmonix is a local-first music library and playlist studio. The React app keeps its catalog search, playlist editing, playback controls, and recommendation scoring in the browser. Playlist data is saved in LocalStorage; sample audio streams from SoundHelix.
+Harmonix is a local-first music library and playlist studio. The React app keeps its catalog search, playlist editing, playback controls, and recommendation scoring in the browser. Playlist data is saved in LocalStorage; sample audio streams from SoundHelix..
 
 ## Features
 
